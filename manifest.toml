@@ -5,7 +5,7 @@ name = "Grocy"
 description.en = "Groceries & household management solution for your home"
 description.fr = "Gestion d'épicerie et de gestion de la maison"
 
-version = "4.7.1~ynh2"
+version = "4.8.1~ynh1"
 
 maintainers = []
 
@@ -46,8 +46,8 @@ ram.runtime = "70M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/grocy/grocy/releases/download/v4.7.1/grocy_4.7.1.zip"
-        sha256 = "c4a10e96ed76664baf465e9b27dc7a31aa08c0e3ad876afdfae4f1ff9ab2fc19"
+        url = "https://github.com/grocy/grocy/releases/download/v4.8.1/grocy_4.8.1.zip"
+        sha256 = "5fa8724ae2441f327c319c9b21ff2e583f09d9458f77f44cc78ff980d6e938e0"
         in_subdir = false
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset = "grocy_.*.zip"
